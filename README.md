@@ -1,6 +1,6 @@
 # Hi, I'm Katia 👋
 
-I'm a full-stack developer specialising in mobile apps with React Native. I'm based in Doha, Qatar, and open to remote work.
+I'm a full-stack developer specialising in mobile apps with React Native. I'm based between Marseille, France, and Doha, Qatar, and open to remote work.
 
 ## Projects
 
